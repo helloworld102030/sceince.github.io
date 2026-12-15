@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 26.8.2.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		h3 { margin-top: 0.1in; margin-bottom: 0.08in; background: transparent; page-break-after: avoid }
+		h3.western { font-weight: bold; font-size: 14pt; font-family: "Liberation Sans", sans-serif }
+		h3.cjk { font-weight: bold; font-size: 14pt; font-family: "AR PL SungtiL GB" }
+		h3.ctl { font-weight: bold; font-family: "Noto Sans Devanagari"; font-size: 14pt }
+		h2 { margin-top: 0.14in; margin-bottom: 0.08in; background: transparent; page-break-after: avoid }
+		h2.western { font-weight: bold; font-size: 16pt; font-family: "Liberation Sans", sans-serif }
+		h2.cjk { font-weight: bold; font-size: 16pt; font-family: "AR PL SungtiL GB" }
+		h2.ctl { font-weight: bold; font-family: "Noto Sans Devanagari"; font-size: 16pt }
+		h1 { margin-bottom: 0.08in; background: transparent; page-break-after: avoid }
+		h1.western { font-weight: bold; font-size: 18pt; font-family: "Liberation Sans", sans-serif }
+		h1.cjk { font-weight: bold; font-size: 18pt; font-family: "AR PL SungtiL GB" }
+		h1.ctl { font-weight: bold; font-family: "Noto Sans Devanagari"; font-size: 18pt }
+		a:link { color: #000080; text-decoration: underline }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><h3 class="western">
+My science fair</h3>
+<h2 class="western">Overall idea</h2>
+<p>This has a system where a key with an NFC tag baked in or stuck on
+it will be inserted into the lock, where an NFC reader will detect
+it. First, a handshake will happen between the tag and arwdiono. When
+the data is extracted from the tag, it will hash the tag to check if
+it matches its internal password. If so, then it will unlock the
+door. If not, the door will stay locked.&nbsp;The unpickable lock</p>
+<h1 class="western">12/11/26</h1>
+<p>I know exactly what I am going to make: an unpickable lock. This
+solves a real-world problem of pickable locks, such as the pin
+tumbler, which is the most common lock. I will put all design
+iterations on this Canva slideshow:
+<a href="https://canva.link/2v5qcpz9xsr3adu">https://canva.link/2v5qcpz9xsr3adu</a>.
+This has a system where a key with an NFC tag baked in or stuck on a
+key will be inserted into the lock, where an NFC reader will detect
+it. When the data is extracted from the tag, the Arduino will check
+if the NFC is locked; if it isn't, it will deny it instantly; if it
+is, then it will hash the tag to check if it matches its internal
+password. If so, then it will unlock the door. If not, the door will
+stay locked. Stuff to still figure out&nbsp;How to say if the door is
+locked or unlocked without compromising the electronics.&nbsp;How to
+code this.&nbsp;Lockout mode after 10 failed attempts&nbsp;Update:
+Found how to code this; software called PictoBlox.&nbsp;Update: An
+external screen could receive only; the ardwion could be sent only.
+It could send to the screen locked or unlocked, and since it is
+one-way, the Arduino could not be hacked via radio signals.&nbsp;Idea:
+I could use my Flipper 0, my phone, and my ardwio uno. All I would
+need left is an NFC reader.</p>
+<h1 class="western">12/15/26</h1>
+<p>I have had a new idea on how to carry this out. Completely
+removing the Arduino. I would code the Flipper Zero to only allow the
+correct NFC tag in by displaying something on the screen and
+emulating an NFC on my S24+. Wait, no, I will still use the NFC and
+Arduino; it is easier to demonstrate than explain computer logic.
+Gotta update the Canva design.&nbsp;Ok, so, I need to have 2 specific
+NFC tags, which I will get, the NFC reader, and that's it. I will,
+uhh, wait to get it. And I have made a backup plan: how do different
+materials affect infrared signals, in case this doesn't work</p>
+<p><br/>
+<br/>
+
+</p>
+</body>
+</html>
